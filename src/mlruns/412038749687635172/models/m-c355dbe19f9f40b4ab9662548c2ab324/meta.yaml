@@ -1,0 +1,11 @@
+artifact_location: file:///c:/Users/siddh/Documents/Data%20Science/Germany%20%28DE%29%20-%20EPF/src/mlruns/412038749687635172/models/m-c355dbe19f9f40b4ab9662548c2ab324/artifacts
+creation_timestamp: 1757772018554
+experiment_id: '412038749687635172'
+last_updated_timestamp: 1757772018554
+lifecycle_stage: active
+model_id: m-c355dbe19f9f40b4ab9662548c2ab324
+model_type: null
+name: model
+source_run_id: ab803082584846c8a3b969d36917836f
+status: 1
+status_message: null

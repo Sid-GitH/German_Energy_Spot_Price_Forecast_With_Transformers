@@ -1,0 +1,14 @@
+artifact_uri: mlflow-artifacts:/0/3954afe75c4e4c3daac155099b721d37/artifacts
+end_time: 1763643391444
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 3954afe75c4e4c3daac155099b721d37
+run_name: Transformer_PriceForecast_Model
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763634034212
+status: 3
+tags: []
+user_id: siddh

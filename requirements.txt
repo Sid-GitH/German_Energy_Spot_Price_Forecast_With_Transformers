@@ -1,0 +1,10 @@
+numpy
+pandas
+tensorflow==2.18.0
+keras
+mlflow
+scikit-learn
+matplotlib
+seaborn
+jupyter
+ipykernel

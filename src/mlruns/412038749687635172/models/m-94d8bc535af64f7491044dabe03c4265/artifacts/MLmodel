@@ -1,0 +1,20 @@
+artifact_path: file:///c:/Users/siddh/Documents/Data%20Science/Germany%20%28DE%29%20-%20EPF/src/mlruns/412038749687635172/models/m-94d8bc535af64f7491044dabe03c4265/artifacts
+flavors:
+  keras:
+    data: data
+    keras_backend: tensorflow
+    keras_version: 3.11.3
+    save_exported_model: false
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.keras
+    python_version: 3.13.0
+mlflow_version: 3.3.2
+model_id: m-94d8bc535af64f7491044dabe03c4265
+model_size_bytes: 1550747
+model_uuid: m-94d8bc535af64f7491044dabe03c4265
+prompts: null
+run_id: 667ce7a59888436684ea0128e9232b1c
+utc_time_created: '2025-09-13 15:06:43.626612'

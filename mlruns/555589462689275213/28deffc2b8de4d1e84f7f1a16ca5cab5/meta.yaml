@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/siddh/Documents/Data%20Science/Germany%20%28DE%29%20-%20EPF/mlruns/555589462689275213/28deffc2b8de4d1e84f7f1a16ca5cab5/artifacts
+end_time: 1763625972039
+entry_point_name: ''
+experiment_id: '555589462689275213'
+lifecycle_stage: active
+run_id: 28deffc2b8de4d1e84f7f1a16ca5cab5
+run_name: Transformer_PriceForecast_Model
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763625961494
+status: 4
+tags: []
+user_id: siddh
