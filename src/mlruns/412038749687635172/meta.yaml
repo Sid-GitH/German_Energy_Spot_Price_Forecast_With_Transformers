@@ -1,0 +1,6 @@
+artifact_location: file:///c:/Users/siddh/Documents/Data%20Science/Germany%20%28DE%29%20-%20EPF/src/mlruns/412038749687635172
+creation_time: 1757771987188
+experiment_id: '412038749687635172'
+last_update_time: 1757771987188
+lifecycle_stage: active
+name: day_ahead_dual_input_lstm

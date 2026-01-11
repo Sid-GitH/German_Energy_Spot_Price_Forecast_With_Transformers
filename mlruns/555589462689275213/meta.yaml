@@ -1,0 +1,6 @@
+artifact_location: file:///c:/Users/siddh/Documents/Data%20Science/Germany%20%28DE%29%20-%20EPF/mlruns/555589462689275213
+creation_time: 1763564879200
+experiment_id: '555589462689275213'
+last_update_time: 1763564879200
+lifecycle_stage: active
+name: Transformer_Keras_Electrcity_Price_Forecast
